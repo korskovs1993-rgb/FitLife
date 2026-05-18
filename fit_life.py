@@ -8,13 +8,13 @@ while True:
         break
     except ValueError:
         print("Ошибка! Введите Ваш возраст в виде числа: ")
-while True:        
+while True:
     try:
         user_weight = float(input("Ваш вес (в кг): "))
         break
     except ValueError:
         print("Ошибка! Введите Ваш вес в виде числа: ")
-while True:       
+while True:
     try:
         user_height = float(input("Ваш рост (в метрах, например 1.75): "))
         break
